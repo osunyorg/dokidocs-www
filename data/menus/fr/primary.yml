@@ -54,4 +54,11 @@ items:
   descendants_targets: []
   path: "/pages/nous-contacter"
   file: content/fr/pages/nous-contacter/_index.html
+- title: Aide
+  slug: aide
+  target: https://aide.dokidocs.com
+  kind: url
+  new_tab: true
+  children: []
+  descendants_targets: []
 
